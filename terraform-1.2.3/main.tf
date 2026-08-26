@@ -116,5 +116,5 @@ resource "aws_nat_gateway" "nat_gateway" {
   }
 }
 resource "random_string" "random" {
-  largo = 16
+  length = 16
 }
